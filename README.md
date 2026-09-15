@@ -184,6 +184,22 @@ your phone. Just ask:
 
 No commands, no hosting setup, no terminal — your Muse takes care of all of it.
 
+## Signal Deck — the visual dashboard (v1.2.0)
+
+Prefer exploring over querying? The **Signal Deck** (`dashboard/`) builds a
+self-contained HTML dashboard from your local PIL database: a topic-ring hero
+over everything you saved, search → synthesis (The Brief), a sources rail, a
+sticky index, and a full archive grid. One file, works offline, your data
+never leaves your machine.
+
+```bash
+cd dashboard
+PIL_DB=~/.local/share/pil/pil.sqlite python3 build-signal.py
+# open pil-signal-deck.html in Chrome/Safari
+```
+
+See `dashboard/README.md` for details, PWA notes, and the QA suite.
+
 ## ![](assets/icons/box.svg#gh-light-mode-only)![](assets/icons/dark/box.svg#gh-dark-mode-only) What's inside
 
 ```
